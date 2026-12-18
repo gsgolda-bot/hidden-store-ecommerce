@@ -1,0 +1,13 @@
+:root {
+   --main: #3b1e3f     ;
+   --dark: #7b576d  ;
+   --bg: #F8F3EC;
+}
+body { background: var(--bg); }
+.bg-main { background: var(--main) !important; }
+.btn-main { background: var(--main); color: #fff; border: none; }
+.btn-main:hover { background: #0099cc; color: #fff; }
+.card img { height: 200px; object-fit: contain; padding: 10px; }
+.side-head { background: var(--main); color: #fff; text-align: center; padding: 10px; font-weight: bold; }
+.side-list a { display: block; background: var(--dark); color: #fff; padding: 8px; text-align: center; text-decoration: none; }
+.side-list a:hover { background: #4d5961; }
